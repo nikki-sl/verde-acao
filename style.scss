@@ -1,0 +1,62 @@
+*{
+    margin: 0; //Remove o espaçamento externo padrão dos navegadores.
+    padding: 0; //Remove o preenchimento padrão
+    box-sizing: border-box; //Inclui passing e borda no calculo do tamanho.
+}
+header {
+    background-color: #66bb6a;
+    height: 20vh;
+    color: #ffffff;
+    //padding-top: 30px;
+    //padding-left: 50px;
+    //padding-right: 30px;
+    //padding-bottom: 70px;
+    //margin: 30px;
+    //margin-top: 20px; //top - em cima
+    //margin-left: 30px; //left - esquerda
+    //margin-right: 50px; //right - direita
+    //margin-bottom: 20px; //botton - embaixo
+    h2 {
+        display: inline-block;
+        width: 40%;
+        padding-left: 160px;
+        margin-top: 40px;
+    }    
+    nav {
+        width: 40%;
+        display: inline-block;
+        text-align: end;
+
+        a {
+            margin-left: 40px;
+            color: #ffffff;
+            text-decoration: none;
+        }
+
+
+       
+    }
+}
+
+.background {
+    background-image: url(/assets/background.png);
+    background-size: cover;
+    height: 80vh;
+    background-repeat: no-repeat;
+    background-position: center;
+
+    color: #ffffff;
+    text-align: center;
+    padding-top: 200px;
+    
+    h1{
+         font-family: "Sansita Swashed", system-ui;
+    }
+
+    p{
+        margin-top: 15px;
+        margin-bottom: 15px;
+        margin-left: 400px;
+        width: 50%;
+    }
+}
